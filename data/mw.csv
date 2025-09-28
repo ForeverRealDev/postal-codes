@@ -1,0 +1,221 @@
+country_code,zipcode,place,state,state_code,province,province_code,community,community_code,latitude,longitude,accuracy
+MW,209101,Tambala,"Central Region",C,Dedza,06,,,-14.0333,34.2333,4
+MW,209103,Kasumbu,"Central Region",C,Dedza,06,,,-14.3,34.35,4
+MW,209104,Kachindamoto,"Central Region",C,Dedza,06,,,-14.3606,34.2637,4
+MW,209105,"Kamenya Gwaza","Central Region",C,Dedza,06,,,-14.3667,34.45,4
+MW,209106,Kaphuka,"Central Region",C,Dedza,06,,,-14.15,34.1667,4
+MW,209107,Chilikumwendo,"Central Region",C,Dedza,06,,,-14.2167,33.95,4
+MW,209108,Kachere,"Central Region",C,Dedza,06,,,-14.4167,34.1167,4
+MW,204101,Chakhaza,"Central Region",C,Dowa,07,,,-13.65,33.7333,4
+MW,204102,Dzoole,"Central Region",C,Dowa,07,,,-13.5791,33.6588,4
+MW,204103,Kayembe,"Central Region",C,Dowa,07,,,-13.6331,33.6001,4
+MW,204104,Mponela,"Central Region",C,Dowa,07,,,-13.5319,33.7401,4
+MW,204106,Msakambewa,"Central Region",C,Dowa,07,,,-13.5357,33.9178,4
+MW,204107,Mkukula,"Central Region",C,Dowa,07,,,-13.7545,33.8265,4
+MW,204109,Chiwere,"Central Region",C,Dowa,07,,,-13.7667,34.1333,4
+MW,201100,Chisikwa,"Central Region",C,"Kasungu Rural",09,,,-14,33.4833,4
+MW,201101,Kaluluma,"Central Region",C,"Kasungu Rural",09,,,-12.5783,33.5196,4
+MW,201103,Chisemphere,"Central Region",C,"Kasungu Rural",09,,,-13.2333,33.4667,4
+MW,201104,Chulu,"Central Region",C,"Kasungu Rural",09,,,-12.82,33.3086,4
+MW,201106,Simlemba,"Central Region",C,"Kasungu Rural",09,,,-12.7444,33.6745,4
+MW,201107,Mphomwa,"Central Region",C,"Kasungu Rural",09,,,-12.8075,33.4334,4
+MW,201109,Mwase,"Central Region",C,"Kasungu Rural",09,,,-13.0667,33.4333,4
+MW,201110,Kaomba,"Central Region",C,"Kasungu Rural",09,,,-13.1,33.5,4
+MW,201111,Wimbe,"Central Region",C,"Kasungu Rural",09,,,-12.9765,33.6837,4
+MW,201112,Kapelula,"Central Region",C,"Kasungu Rural",09,,,-12.9062,33.8019,4
+MW,201113,Kapichira,"Central Region",C,"Kasungu Rural",09,,,-12.8833,33.9333,4
+MW,201114,Mdunga,"Central Region",C,"Kasungu Rural",09,,,-12.9863,33.8332,4
+MW,201116,Chambwe,"Central Region",C,"Kasungu Rural",09,,,-13.2,33.65,4
+MW,201118,Mawawa,"Central Region",C,"Kasungu Rural",09,,,-13.1,33.3833,4
+MW,201119,Lukwa,"Central Region",C,"Kasungu Rural",09,,,-13.1,33.45,4
+MW,201120,Njombwa,"Central Region",C,"Kasungu Rural",09,,,-13.3,33.5167,4
+MW,201121,Kawamba,"Central Region",C,"Kasungu Rural",09,,,-13.2969,33.341,4
+MW,201123,Chaima,"Central Region",C,"Kasungu Rural",09,,,-13.3167,33.4833,4
+MW,201125,Santhe,"Central Region",C,"Kasungu Rural",09,,,-13.467,33.3838,4
+MW,201302,Mponda,"Central Region",C,"Kasungu Municipality",09,,,-13.6333,33.45,4
+MW,201306,Kasalika,"Central Region",C,"Kasungu Municipality",09,,,-13.0333,33.5,4
+MW,201308,Chitete,"Central Region",C,"Kasungu Municipality",09,,,-13.4167,33.8333,4
+MW,201311,Gundani,"Central Region",C,"Kasungu Municipality",09,,,-13.05,33.5,4
+MW,206101,Khongoni,"Central Region",C,"Lilongwe Rural",11,,,-13.8528,33.3737,4
+MW,206102,Kabudula,"Central Region",C,"Lilongwe Rural",11,,,-13.6667,33.4167,4
+MW,206103,Mtema,"Central Region",C,"Lilongwe Rural",11,,,-13.8167,33.6667,4
+MW,206105,Chitukula,"Central Region",C,"Lilongwe Rural",11,,,-13.7819,33.7493,4
+MW,206106,Chimutu,"Central Region",C,"Lilongwe Rural",11,,,-14.0667,33.8167,4
+MW,206108,Mazengera,"Central Region",C,"Lilongwe Rural",11,,,-14.0667,33.9667,4
+MW,206109,Kalumbu,"Central Region",C,"Lilongwe Rural",11,,,-14.1351,33.9471,4
+MW,206110,Chadza,"Central Region",C,"Lilongwe Rural",11,,,-14.157,33.8429,4
+MW,206111,Kalumba,"Central Region",C,"Lilongwe Rural",11,,,-14.0833,33.8167,4
+MW,206113,Njewa,"Central Region",C,"Lilongwe Rural",11,,,-13.9833,33.7167,4
+MW,206114,Malili,"Central Region",C,"Lilongwe Rural",11,,,-14.0784,33.6959,4
+MW,206115,Kalolo,"Central Region",C,"Lilongwe Rural",11,,,-14,33.3833,4
+MW,206118,Masula,"Central Region",C,"Lilongwe Rural",11,,,-14.1597,33.6943,4
+MW,207201,"Area 1","Central Region",C,"Lilongwe Urban",11,,,-14.0012,33.7727,4
+MW,207207,"Area 7","Central Region",C,"Lilongwe Urban",11,,,-13.987,33.798,4
+MW,207218,"Area 18","Central Region",C,"Lilongwe Urban",11,,,-13.9417,33.766,4
+MW,207221,"Area 21","Central Region",C,"Lilongwe Urban",11,,,-13.9937,33.8112,4
+MW,207222,"Area 22","Central Region",C,"Lilongwe Urban",11,,,-14.0116,33.7991,4
+MW,207223,"Area 23","Central Region",C,"Lilongwe Urban",11,,,-14.0168,33.7941,4
+MW,207224,"Area 24","Central Region",C,"Lilongwe Urban",11,,,-14.026,33.7956,4
+MW,207225,"Area 25","Central Region",C,"Lilongwe Urban",11,,,-13.8795,33.7242,4
+MW,207236,"Area 36","Central Region",C,"Lilongwe Urban",11,,,-14.0226,33.7847,4
+MW,207244,"Area 44","Central Region",C,"Lilongwe Urban",11,,,-13.9607,33.8526,4
+MW,207247,"Area 47","Central Region",C,"Lilongwe Urban",11,,,-13.9581,33.7548,4
+MW,207249,"Area 49","Central Region",C,"Lilongwe Urban",11,,,-13.9209,33.7467,4
+MW,207250,"Area 50","Central Region",C,"Lilongwe Urban",11,,,-13.9096,33.7701,4
+MW,207255,"Area 55","Central Region",C,"Lilongwe Urban",11,,,-13.8343,33.7631,4
+MW,207257,"Area 57","Central Region",C,"Lilongwe Urban",11,,,-14.0106,33.7022,4
+MW,205101,Gumba,"Central Region",C,Mchinji,13,,,-13.424,33.1102,4
+MW,205102,Mkanda,"Central Region",C,Mchinji,13,,,-13.5147,32.9597,4
+MW,205105,Kazyozyo,"Central Region",C,Mchinji,13,,,-13.5676,32.8613,4
+MW,205106,Kapunula,"Central Region",C,Mchinji,13,,,-13.5874,32.7819,4
+MW,205108,Mduwa,"Central Region",C,Mchinji,13,,,-13.7211,33.0853,4
+MW,205109,Nyoka,"Central Region",C,Mchinji,13,,,-13.7004,32.9056,4
+MW,205110,Mlonyeni,"Central Region",C,Mchinji,13,,,-13.8582,33.026,4
+MW,205111,Zulu,"Central Region",C,Mchinji,13,,,-13.8147,32.9688,4
+MW,210101,Masasa,"Central Region",C,Ntcheu,16,,,-14.4359,34.4332,4
+MW,210102,Chakhumbira,"Central Region",C,Ntcheu,16,,,-14.5667,34.7,4
+MW,210104,Njolomole,"Central Region",C,Ntcheu,16,,,-14.6493,34.5579,4
+MW,210105,Kwataine,"Central Region",C,Ntcheu,16,,,-14.8333,34.6833,4
+MW,210106,Makwangwala,"Central Region",C,Ntcheu,16,,,-14.8,34.7667,4
+MW,210107,Mkutumula,"Central Region",C,Ntcheu,16,,,-14.846,34.8927,4
+MW,210109,Mpando,"Central Region",C,Ntcheu,16,,,-13.4333,33.85,4
+MW,210110,Phambala,"Central Region",C,Ntcheu,16,,,-14.1167,33.9667,4
+MW,202101,Kafuzila,"Central Region",C,"Nkhota Kota",18,,,-12.3,34.0333,4
+MW,202102,Kanyenda,"Central Region",C,"Nkhota Kota",18,,,-12.4676,34.0893,4
+MW,202104,Mphonde,"Central Region",C,"Nkhota Kota",18,,,-12.8011,34.2245,4
+MW,202106,Kalimanjira,"Central Region",C,"Nkhota Kota",18,,,-12.8042,34.083,4
+MW,202107,Mwadzama,"Central Region",C,"Nkhota Kota",18,,,-13.4116,34.2848,4
+MW,202108,Mwansambo,"Central Region",C,"Nkhota Kota",18,,,-13.3093,34.1178,4
+MW,203100,"Ntchisi BOMA","Central Region",C,Ntchisi,20,,,-13.5277,33.9149,4
+MW,203102,Nthondo,"Central Region",C,Ntchisi,20,,,-13.25,34.0167,4
+MW,203103,Malenga,"Central Region",C,Ntchisi,20,,,-13.3337,33.8904,4
+MW,203104,Kasakula,"Central Region",C,Ntchisi,20,,,-13.35,34.0833,4
+MW,203107,Chikho,"Central Region",C,Ntchisi,20,,,-13.3839,34.0834,4
+MW,208103,Mwanza,"Central Region",C,Salima,22,,,-13.6,33.4667,4
+MW,208105,Karonga,"Central Region",C,Salima,22,,,-13.7707,34.4405,4
+MW,208106,Maganga,"Central Region",C,Salima,22,,,-13.875,34.5778,4
+MW,208107,Kambwiri,"Central Region",C,Salima,22,,,-13.7955,34.4081,4
+MW,208108,Pemba,"Central Region",C,Salima,22,,,-13.8199,34.5126,4
+MW,208109,Ndindi,"Central Region",C,Salima,22,,,-13.9725,34.5132,4
+MW,101101,Kameme,"Northern Region",N,Chitipa,04,,,-9.5667,33.0833,4
+MW,101106,Mwenewenya,"Northern Region",N,Chitipa,04,,,-10.1121,33.5742,4
+MW,101108,Nthalire,"Northern Region",N,Chitipa,04,,,-10.3349,33.6257,4
+MW,102100,Karonga,"Northern Region",N,Karonga,08,,,-9.9333,33.9333,4
+MW,104102,Mtwalo,"Northern Region",N,Mzimba,15,,,-11.3833,33.75,4
+MW,104104,Mpherembe,"Northern Region",N,Mzimba,15,,,-11.2833,33.6,4
+MW,104105,Chindi,"Northern Region",N,Mzimba,15,,,-11.45,33.4167,4
+MW,104106,"Kampingo Sibande","Northern Region",N,Mzimba,15,,,-11.4833,33.8,4
+MW,104107,M’mbelwa,"Northern Region",N,Mzimba,15,,,-11.6264,33.6159,4
+MW,104110,"Levi Jere","Northern Region",N,Mzimba,15,,,-12.351,33.5664,4
+MW,104112,Mabulabo,"Northern Region",N,Mzimba,15,,,-12.5954,33.6011,4
+MW,105206,Katoto,"Northern Region",N,Mzuzu,15,,,-11.4592,34.0096,4
+MW,105209,Chiputula,"Northern Region",N,Mzuzu,15,,,-11.4415,34.0165,4
+MW,105211,Katawa,"Northern Region",N,Mzuzu,15,,,-10.9333,34.0167,4
+MW,105214,Kaningína,"Northern Region",N,Mzuzu,15,,,-11.4656,34.0207,4
+MW,105215,Masasa,"Northern Region",N,Mzuzu,15,,,-12.0167,34.6167,4
+MW,106101,Mkondowe,"Northern Region",N,"Nkhata Bay",17,,,-11.0417,34.2127,4
+MW,106102,Boghoyo,"Northern Region",N,"Nkhata Bay",17,,,-11.1023,34.2252,4
+MW,106105,Timbiri,"Northern Region",N,"Nkhata Bay",17,,,-11.5428,34.192,4
+MW,106107,Mankhambira,"Northern Region",N,"Nkhata Bay",17,,,-11.7206,34.2958,4
+MW,106108,Fukamalaza,"Northern Region",N,"Nkhata Bay",17,,,-11.75,34.2333,4
+MW,106109,Malanda,"Northern Region",N,"Nkhata Bay",17,,,-11.8667,34.1667,4
+MW,106110,Kabunduli,"Northern Region",N,"Nkhata Bay",17,,,-11.7333,34.0667,4
+MW,106111,"Malenga Mzoma","Northern Region",N,"Nkhata Bay",17,,,-11.9323,34.1334,4
+MW,106112,Fukamapiri,"Northern Region",N,"Nkhata Bay",17,,,-11.952,34.1163,4
+MW,106113,Zilakoma,"Northern Region",N,"Nkhata Bay",17,,,-12.0905,34.0557,4
+MW,103100,"Rumphi BOMA","Northern Region",N,Rumphi,21,,,-11.0186,33.8575,4
+MW,103107,Mwahenga,"Northern Region",N,Rumphi,21,,,-10.9167,33.9833,4
+MW,103110,Katumbi,"Northern Region",N,Rumphi,21,,,-10.8125,33.5227,4
+MW,315101,Chapananga,"Southern Region",S,Chikwawa,02,,,-16.0528,34.7777,4
+MW,315102,Kasisi,"Southern Region",S,Chikwawa,02,,,-15.9577,34.7718,4
+MW,315104,Katunga,"Southern Region",S,Chikwawa,02,,,-16.073,34.8196,4
+MW,315107,Lundu,"Southern Region",S,Chikwawa,02,,,-15.9841,34.4487,4
+MW,315110,Ngabu,"Southern Region",S,Chikwawa,02,,,-16.4943,34.9115,4
+MW,315113,Masache,"Southern Region",S,Chikwawa,02,,,-16.5667,34.95,4
+MW,306100,"Chiradzulu BOMA","Southern Region",S,Chiradzulu,03,,,-15.6746,35.1407,4
+MW,306102,Mpama,"Southern Region",S,Chiradzulu,03,,,-14.6077,35.469,4
+MW,306105,Kadewere,"Southern Region",S,Chiradzulu,03,,,-15.5,35.3833,4
+MW,306106,Onga,"Southern Region",S,Chiradzulu,03,,,-15.35,35.3833,4
+MW,306108,Mpunga,"Southern Region",S,Chiradzulu,03,,,-14.8,35.5833,4
+MW,310101,Bvumbwe,"Southern Region",S,Thyolo,05,,,-15.9167,35.0667,4
+MW,310102,Thomas,"Southern Region",S,Thyolo,05,,,-16.0833,34.55,4
+MW,310103,Mphuka,"Southern Region",S,Thyolo,05,,,-16.2333,34.6833,4
+MW,310110,Kapichi,"Southern Region",S,Thyolo,05,,,-16.1058,35.1506,4
+MW,310114,Nsabwe,"Southern Region",S,Thyolo,05,,,-16.3333,35.2167,4
+MW,301100,Lulanga,"Southern Region",S,"Mangochi Rural",12,,,-14.7833,35.6833,4
+MW,301101,Makanjila,"Southern Region",S,"Mangochi Rural",12,,,-13.7088,35.0448,4
+MW,301105,Jalasi,"Southern Region",S,"Mangochi Rural",12,,,-14.3635,35.4454,4
+MW,301107,Chiunda,"Southern Region",S,"Mangochi Rural",12,,,-14.7595,35.3817,4
+MW,301108,Nankumba,"Southern Region",S,"Mangochi Rural",12,,,-14.3645,34.8227,4
+MW,301110,Mponda,"Southern Region",S,"Mangochi Rural",12,,,-14.4781,35.2645,4
+MW,301111,Ntonda,"Southern Region",S,"Mangochi Rural",12,,,-14.5239,35.3744,4
+MW,301112,Chilipa,"Southern Region",S,"Mangochi Rural",12,,,-14.698,34.9779,4
+MW,301113,Chimwala,"Southern Region",S,"Mangochi Rural",12,,,-14.6386,35.1833,4
+MW,316101,Mlolo,"Southern Region",S,Nsanje,19,,,-16.75,35.1667,4
+MW,316102,Mbenje,"Southern Region",S,Nsanje,19,,,-16.9804,35.2135,4
+MW,316104,Tengani,"Southern Region",S,Nsanje,19,,,-16.7333,35.2667,4
+MW,316105,Malemia,"Southern Region",S,Nsanje,19,,,-16.45,34.8833,4
+MW,316106,Ngabu,"Southern Region",S,Nsanje,19,,,-16.9654,35.2166,4
+MW,316107,Makoko,"Southern Region",S,Nsanje,19,,,-17.0022,35.1912,4
+MW,316108,Chimombo,"Southern Region",S,Nsanje,19,,,-17.0167,35.2333,4
+MW,316109,Nyachikadza,"Southern Region",S,Nsanje,19,,,-17.1167,35.3,4
+MW,316110,Ndamera,"Southern Region",S,Nsanje,19,,,-17.0958,35.219,4
+MW,304102,Malemia,"Southern Region",S,"Zomba Rural",23,,,-15.2667,35.3667,4
+MW,304108,Chikowi,"Southern Region",S,"Zomba Rural",23,,,-15.4167,35.3,4
+MW,304109,Mwambo,"Southern Region",S,"Zomba Rural",23,,,-15.4356,35.5144,4
+MW,305210,Malonje,"Southern Region",S,"Zomba Urban",23,,,-15.3667,35.35,4
+MW,305214,Mpunga,"Southern Region",S,"Zomba Urban",23,,,-14.8,35.5833,4
+MW,311101,Chigaru,"Southern Region",S,"Blantyre Rural",24,,,-15.3626,34.9397,4
+MW,311102,Lundu,"Southern Region",S,"Blantyre Rural",24,,,-15.3833,34.9833,4
+MW,311104,Kuntaja,"Southern Region",S,"Blantyre Rural",24,,,-15.513,34.4933,4
+MW,311105,Chileka,"Southern Region",S,"Blantyre Rural",24,,,-15.6679,34.9376,4
+MW,311106,Kapeni,"Southern Region",S,"Blantyre Rural",24,,,-15.785,35.0085,4
+MW,311108,Makata,"Southern Region",S,"Blantyre Rural",24,,,-15.7872,35.0305,4
+MW,311109,Machinjiri,"Southern Region",S,"Blantyre Rural",24,,,-15.2325,35.4146,4
+MW,311110,Somba,"Southern Region",S,"Blantyre Rural",24,,,-15.8667,34.9667,4
+MW,311111,Mpemba,"Southern Region",S,"Blantyre Rural",24,,,-15.8833,34.95,4
+MW,312202,Kachere,"Southern Region",S,"Blantyre Urban",24,,,-15.8074,35.0233,4
+MW,312205,Ndirande,"Southern Region",S,"Blantyre Urban",24,,,-15.7697,35.0416,4
+MW,312210,Mbayani,"Southern Region",S,"Blantyre Urban",24,,,-15.7717,35.003,4
+MW,312211,Nyambadwe,"Southern Region",S,"Blantyre Urban",24,,,-15.7737,35.022,4
+MW,312212,Chilomoni,"Southern Region",S,"Blantyre Urban",24,,,-15.7793,34.9824,4
+MW,312214,Sunnyside,"Southern Region",S,"Blantyre Urban",24,,,-15.7973,34.9955,4
+MW,312216,Zingwangwa,"Southern Region",S,"Blantyre Urban",24,,,-15.8186,35.0154,4
+MW,312217,Chilobwe,"Southern Region",S,"Blantyre Urban",24,,,-15.8301,35.0069,4
+MW,312220,Nkolokosa,"Southern Region",S,"Blantyre Urban",24,,,-15.8143,35.0031,4
+MW,312222,Naperi,"Southern Region",S,"Blantyre Urban",24,,,-15.6473,34.9396,4
+MW,312223,"Mount Pleasant","Southern Region",S,"Blantyre Urban",24,,,-15.7984,35.0149,4
+MW,312224,Mandala,"Southern Region",S,"Blantyre Urban",24,,,-15.7937,35.0059,4
+MW,312225,Chichiri,"Southern Region",S,"Blantyre Urban",24,,,-15.8025,35.0475,4
+MW,312227,Kanjedza,"Southern Region",S,"Blantyre Urban",24,,,-15.8175,35.0474,4
+MW,312228,Mudi,"Southern Region",S,"Blantyre Urban",24,,,-15.8012,35.0727,4
+MW,312229,Limbe,"Southern Region",S,"Blantyre Urban",24,,,-15.809,35.0602,4
+MW,312230,Mpingwe,"Southern Region",S,"Blantyre Urban",24,,,-15.8106,35.0713,4
+MW,312231,Bangwe,"Southern Region",S,"Blantyre Urban",24,,,-15.8226,35.1006,4
+MW,312235,Chiwembe,"Southern Region",S,"Blantyre Urban",24,,,-15.8344,35.0509,4
+MW,312238,Chigumula,"Southern Region",S,"Blantyre Urban",24,,,-15.916,35.0554,4
+MW,314101,Kanduku,"Southern Region",S,Mwanza,25,,,-15.5617,34.5026,4
+MW,302100,Balaka,"Southern Region",S,Balaka,26,,,-14.9793,34.9557,4
+MW,302102,Kalembo,"Southern Region",S,Balaka,26,,,-14.8446,35.1692,4
+MW,302104,Toleza,"Southern Region",S,Balaka,26,,,-14.9319,35.0084,4
+MW,302105,Matola,"Southern Region",S,Balaka,26,,,-14.9473,34.965,4
+MW,302109,Phalula,"Southern Region",S,Balaka,26,,,-15.2244,34.8903,4
+MW,302110,Nkaya,"Southern Region",S,Balaka,26,,,-15.1282,35.0298,4
+MW,303102,Nyambi,"Southern Region",S,Machinga,28,,,-14.6597,35.6276,4
+MW,303104,Ngokwe,"Southern Region",S,Machinga,28,,,-14.75,35.6167,4
+MW,303105,Chikweo,"Southern Region",S,Machinga,28,,,-14.7648,35.6691,4
+MW,303107,Kapoloma,"Southern Region",S,Machinga,28,,,-14.7333,35.5667,4
+MW,303109,Chiwalo,"Southern Region",S,Machinga,28,,,-14.7333,35.5333,4
+MW,303110,Liwonde,"Southern Region",S,Machinga,28,,,-15.0667,35.2254,4
+MW,303111,Kawinga,"Southern Region",S,Machinga,28,,,-14.85,35.55,4
+MW,303112,Mlomba,"Southern Region",S,Machinga,28,,,-15.0379,35.4639,4
+MW,303113,Nsanama,"Southern Region",S,Machinga,28,,,-14.9667,35.5167,4
+MW,303114,Mposa,"Southern Region",S,Machinga,28,,,-15.1667,35.5167,4
+MW,303115,Chamba,"Southern Region",S,Machinga,28,,,-14.7775,35.3963,4
+MW,303117,Mkula,"Southern Region",S,Machinga,28,,,-15.1723,35.3115,4
+MW,308100,"Mulanje BOMA","Southern Region",S,Mulanje,29,,,-16.0316,35.5,4
+MW,308101,Juma,"Southern Region",S,Mulanje,29,,,-14.6167,35.6,4
+MW,308104,Chikumbu,"Southern Region",S,Mulanje,29,,,-15.4667,35.35,4
+MW,307102,Chiwalo,"Southern Region",S,Phalombe,30,,,-14.7333,35.5333,4
+MW,313101,Dambe,"Southern Region",S,Neno,31,,,-15.3819,34.5709,4
+MW,313105,Mlauli,"Southern Region",S,Neno,31,,,-15.4761,34.6363,4

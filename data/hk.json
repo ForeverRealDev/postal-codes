@@ -1,0 +1,16 @@
+[
+    {
+        "country_code": "HK",
+        "zipcode": "999077",
+        "place": "Hong Kong Special Administrative Region",
+        "state": "",
+        "state_code": "",
+        "province": "",
+        "province_code": "",
+        "community": "",
+        "community_code": "",
+        "latitude": "22.25",
+        "longitude": "114.1667",
+        "accuracy": "4"
+    }
+]

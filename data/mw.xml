@@ -1,0 +1,3083 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zipcodes>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>209101</zipcode>
+    <place>Tambala</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dedza</province>
+    <province_code>06</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0333</latitude>
+    <longitude>34.2333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>209103</zipcode>
+    <place>Kasumbu</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dedza</province>
+    <province_code>06</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.3</latitude>
+    <longitude>34.35</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>209104</zipcode>
+    <place>Kachindamoto</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dedza</province>
+    <province_code>06</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.3606</latitude>
+    <longitude>34.2637</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>209105</zipcode>
+    <place>Kamenya Gwaza</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dedza</province>
+    <province_code>06</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.3667</latitude>
+    <longitude>34.45</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>209106</zipcode>
+    <place>Kaphuka</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dedza</province>
+    <province_code>06</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.15</latitude>
+    <longitude>34.1667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>209107</zipcode>
+    <place>Chilikumwendo</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dedza</province>
+    <province_code>06</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.2167</latitude>
+    <longitude>33.95</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>209108</zipcode>
+    <place>Kachere</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dedza</province>
+    <province_code>06</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.4167</latitude>
+    <longitude>34.1167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>204101</zipcode>
+    <place>Chakhaza</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dowa</province>
+    <province_code>07</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.65</latitude>
+    <longitude>33.7333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>204102</zipcode>
+    <place>Dzoole</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dowa</province>
+    <province_code>07</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.5791</latitude>
+    <longitude>33.6588</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>204103</zipcode>
+    <place>Kayembe</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dowa</province>
+    <province_code>07</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.6331</latitude>
+    <longitude>33.6001</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>204104</zipcode>
+    <place>Mponela</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dowa</province>
+    <province_code>07</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.5319</latitude>
+    <longitude>33.7401</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>204106</zipcode>
+    <place>Msakambewa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dowa</province>
+    <province_code>07</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.5357</latitude>
+    <longitude>33.9178</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>204107</zipcode>
+    <place>Mkukula</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dowa</province>
+    <province_code>07</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.7545</latitude>
+    <longitude>33.8265</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>204109</zipcode>
+    <place>Chiwere</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Dowa</province>
+    <province_code>07</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.7667</latitude>
+    <longitude>34.1333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201100</zipcode>
+    <place>Chisikwa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14</latitude>
+    <longitude>33.4833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201101</zipcode>
+    <place>Kaluluma</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.5783</latitude>
+    <longitude>33.5196</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201103</zipcode>
+    <place>Chisemphere</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.2333</latitude>
+    <longitude>33.4667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201104</zipcode>
+    <place>Chulu</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.82</latitude>
+    <longitude>33.3086</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201106</zipcode>
+    <place>Simlemba</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.7444</latitude>
+    <longitude>33.6745</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201107</zipcode>
+    <place>Mphomwa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.8075</latitude>
+    <longitude>33.4334</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201109</zipcode>
+    <place>Mwase</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.0667</latitude>
+    <longitude>33.4333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201110</zipcode>
+    <place>Kaomba</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.1</latitude>
+    <longitude>33.5</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201111</zipcode>
+    <place>Wimbe</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.9765</latitude>
+    <longitude>33.6837</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201112</zipcode>
+    <place>Kapelula</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.9062</latitude>
+    <longitude>33.8019</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201113</zipcode>
+    <place>Kapichira</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.8833</latitude>
+    <longitude>33.9333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201114</zipcode>
+    <place>Mdunga</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.9863</latitude>
+    <longitude>33.8332</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201116</zipcode>
+    <place>Chambwe</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.2</latitude>
+    <longitude>33.65</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201118</zipcode>
+    <place>Mawawa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.1</latitude>
+    <longitude>33.3833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201119</zipcode>
+    <place>Lukwa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.1</latitude>
+    <longitude>33.45</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201120</zipcode>
+    <place>Njombwa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.3</latitude>
+    <longitude>33.5167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201121</zipcode>
+    <place>Kawamba</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.2969</latitude>
+    <longitude>33.341</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201123</zipcode>
+    <place>Chaima</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.3167</latitude>
+    <longitude>33.4833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201125</zipcode>
+    <place>Santhe</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Rural</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.467</latitude>
+    <longitude>33.3838</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201302</zipcode>
+    <place>Mponda</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Municipality</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.6333</latitude>
+    <longitude>33.45</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201306</zipcode>
+    <place>Kasalika</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Municipality</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.0333</latitude>
+    <longitude>33.5</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201308</zipcode>
+    <place>Chitete</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Municipality</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.4167</latitude>
+    <longitude>33.8333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>201311</zipcode>
+    <place>Gundani</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Kasungu Municipality</province>
+    <province_code>09</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.05</latitude>
+    <longitude>33.5</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206101</zipcode>
+    <place>Khongoni</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.8528</latitude>
+    <longitude>33.3737</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206102</zipcode>
+    <place>Kabudula</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.6667</latitude>
+    <longitude>33.4167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206103</zipcode>
+    <place>Mtema</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.8167</latitude>
+    <longitude>33.6667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206105</zipcode>
+    <place>Chitukula</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.7819</latitude>
+    <longitude>33.7493</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206106</zipcode>
+    <place>Chimutu</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0667</latitude>
+    <longitude>33.8167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206108</zipcode>
+    <place>Mazengera</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0667</latitude>
+    <longitude>33.9667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206109</zipcode>
+    <place>Kalumbu</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.1351</latitude>
+    <longitude>33.9471</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206110</zipcode>
+    <place>Chadza</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.157</latitude>
+    <longitude>33.8429</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206111</zipcode>
+    <place>Kalumba</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0833</latitude>
+    <longitude>33.8167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206113</zipcode>
+    <place>Njewa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.9833</latitude>
+    <longitude>33.7167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206114</zipcode>
+    <place>Malili</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0784</latitude>
+    <longitude>33.6959</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206115</zipcode>
+    <place>Kalolo</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14</latitude>
+    <longitude>33.3833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>206118</zipcode>
+    <place>Masula</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Rural</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.1597</latitude>
+    <longitude>33.6943</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207201</zipcode>
+    <place>Area 1</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0012</latitude>
+    <longitude>33.7727</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207207</zipcode>
+    <place>Area 7</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.987</latitude>
+    <longitude>33.798</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207218</zipcode>
+    <place>Area 18</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.9417</latitude>
+    <longitude>33.766</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207221</zipcode>
+    <place>Area 21</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.9937</latitude>
+    <longitude>33.8112</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207222</zipcode>
+    <place>Area 22</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0116</latitude>
+    <longitude>33.7991</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207223</zipcode>
+    <place>Area 23</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0168</latitude>
+    <longitude>33.7941</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207224</zipcode>
+    <place>Area 24</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.026</latitude>
+    <longitude>33.7956</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207225</zipcode>
+    <place>Area 25</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.8795</latitude>
+    <longitude>33.7242</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207236</zipcode>
+    <place>Area 36</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0226</latitude>
+    <longitude>33.7847</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207244</zipcode>
+    <place>Area 44</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.9607</latitude>
+    <longitude>33.8526</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207247</zipcode>
+    <place>Area 47</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.9581</latitude>
+    <longitude>33.7548</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207249</zipcode>
+    <place>Area 49</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.9209</latitude>
+    <longitude>33.7467</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207250</zipcode>
+    <place>Area 50</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.9096</latitude>
+    <longitude>33.7701</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207255</zipcode>
+    <place>Area 55</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.8343</latitude>
+    <longitude>33.7631</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>207257</zipcode>
+    <place>Area 57</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Lilongwe Urban</province>
+    <province_code>11</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.0106</latitude>
+    <longitude>33.7022</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>205101</zipcode>
+    <place>Gumba</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Mchinji</province>
+    <province_code>13</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.424</latitude>
+    <longitude>33.1102</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>205102</zipcode>
+    <place>Mkanda</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Mchinji</province>
+    <province_code>13</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.5147</latitude>
+    <longitude>32.9597</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>205105</zipcode>
+    <place>Kazyozyo</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Mchinji</province>
+    <province_code>13</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.5676</latitude>
+    <longitude>32.8613</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>205106</zipcode>
+    <place>Kapunula</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Mchinji</province>
+    <province_code>13</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.5874</latitude>
+    <longitude>32.7819</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>205108</zipcode>
+    <place>Mduwa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Mchinji</province>
+    <province_code>13</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.7211</latitude>
+    <longitude>33.0853</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>205109</zipcode>
+    <place>Nyoka</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Mchinji</province>
+    <province_code>13</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.7004</latitude>
+    <longitude>32.9056</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>205110</zipcode>
+    <place>Mlonyeni</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Mchinji</province>
+    <province_code>13</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.8582</latitude>
+    <longitude>33.026</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>205111</zipcode>
+    <place>Zulu</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Mchinji</province>
+    <province_code>13</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.8147</latitude>
+    <longitude>32.9688</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>210101</zipcode>
+    <place>Masasa</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntcheu</province>
+    <province_code>16</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.4359</latitude>
+    <longitude>34.4332</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>210102</zipcode>
+    <place>Chakhumbira</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntcheu</province>
+    <province_code>16</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.5667</latitude>
+    <longitude>34.7</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>210104</zipcode>
+    <place>Njolomole</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntcheu</province>
+    <province_code>16</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.6493</latitude>
+    <longitude>34.5579</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>210105</zipcode>
+    <place>Kwataine</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntcheu</province>
+    <province_code>16</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.8333</latitude>
+    <longitude>34.6833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>210106</zipcode>
+    <place>Makwangwala</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntcheu</province>
+    <province_code>16</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.8</latitude>
+    <longitude>34.7667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>210107</zipcode>
+    <place>Mkutumula</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntcheu</province>
+    <province_code>16</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.846</latitude>
+    <longitude>34.8927</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>210109</zipcode>
+    <place>Mpando</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntcheu</province>
+    <province_code>16</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.4333</latitude>
+    <longitude>33.85</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>210110</zipcode>
+    <place>Phambala</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntcheu</province>
+    <province_code>16</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.1167</latitude>
+    <longitude>33.9667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>202101</zipcode>
+    <place>Kafuzila</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Nkhota Kota</province>
+    <province_code>18</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.3</latitude>
+    <longitude>34.0333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>202102</zipcode>
+    <place>Kanyenda</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Nkhota Kota</province>
+    <province_code>18</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.4676</latitude>
+    <longitude>34.0893</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>202104</zipcode>
+    <place>Mphonde</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Nkhota Kota</province>
+    <province_code>18</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.8011</latitude>
+    <longitude>34.2245</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>202106</zipcode>
+    <place>Kalimanjira</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Nkhota Kota</province>
+    <province_code>18</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.8042</latitude>
+    <longitude>34.083</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>202107</zipcode>
+    <place>Mwadzama</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Nkhota Kota</province>
+    <province_code>18</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.4116</latitude>
+    <longitude>34.2848</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>202108</zipcode>
+    <place>Mwansambo</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Nkhota Kota</province>
+    <province_code>18</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.3093</latitude>
+    <longitude>34.1178</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>203100</zipcode>
+    <place>Ntchisi BOMA</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntchisi</province>
+    <province_code>20</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.5277</latitude>
+    <longitude>33.9149</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>203102</zipcode>
+    <place>Nthondo</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntchisi</province>
+    <province_code>20</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.25</latitude>
+    <longitude>34.0167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>203103</zipcode>
+    <place>Malenga</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntchisi</province>
+    <province_code>20</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.3337</latitude>
+    <longitude>33.8904</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>203104</zipcode>
+    <place>Kasakula</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntchisi</province>
+    <province_code>20</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.35</latitude>
+    <longitude>34.0833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>203107</zipcode>
+    <place>Chikho</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Ntchisi</province>
+    <province_code>20</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.3839</latitude>
+    <longitude>34.0834</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>208103</zipcode>
+    <place>Mwanza</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Salima</province>
+    <province_code>22</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.6</latitude>
+    <longitude>33.4667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>208105</zipcode>
+    <place>Karonga</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Salima</province>
+    <province_code>22</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.7707</latitude>
+    <longitude>34.4405</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>208106</zipcode>
+    <place>Maganga</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Salima</province>
+    <province_code>22</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.875</latitude>
+    <longitude>34.5778</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>208107</zipcode>
+    <place>Kambwiri</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Salima</province>
+    <province_code>22</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.7955</latitude>
+    <longitude>34.4081</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>208108</zipcode>
+    <place>Pemba</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Salima</province>
+    <province_code>22</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.8199</latitude>
+    <longitude>34.5126</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>208109</zipcode>
+    <place>Ndindi</place>
+    <state>Central Region</state>
+    <state_code>C</state_code>
+    <province>Salima</province>
+    <province_code>22</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.9725</latitude>
+    <longitude>34.5132</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>101101</zipcode>
+    <place>Kameme</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Chitipa</province>
+    <province_code>04</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-9.5667</latitude>
+    <longitude>33.0833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>101106</zipcode>
+    <place>Mwenewenya</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Chitipa</province>
+    <province_code>04</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-10.1121</latitude>
+    <longitude>33.5742</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>101108</zipcode>
+    <place>Nthalire</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Chitipa</province>
+    <province_code>04</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-10.3349</latitude>
+    <longitude>33.6257</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>102100</zipcode>
+    <place>Karonga</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Karonga</province>
+    <province_code>08</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-9.9333</latitude>
+    <longitude>33.9333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>104102</zipcode>
+    <place>Mtwalo</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzimba</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.3833</latitude>
+    <longitude>33.75</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>104104</zipcode>
+    <place>Mpherembe</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzimba</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.2833</latitude>
+    <longitude>33.6</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>104105</zipcode>
+    <place>Chindi</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzimba</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.45</latitude>
+    <longitude>33.4167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>104106</zipcode>
+    <place>Kampingo Sibande</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzimba</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.4833</latitude>
+    <longitude>33.8</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>104107</zipcode>
+    <place>M’mbelwa</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzimba</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.6264</latitude>
+    <longitude>33.6159</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>104110</zipcode>
+    <place>Levi Jere</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzimba</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.351</latitude>
+    <longitude>33.5664</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>104112</zipcode>
+    <place>Mabulabo</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzimba</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.5954</latitude>
+    <longitude>33.6011</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>105206</zipcode>
+    <place>Katoto</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzuzu</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.4592</latitude>
+    <longitude>34.0096</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>105209</zipcode>
+    <place>Chiputula</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzuzu</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.4415</latitude>
+    <longitude>34.0165</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>105211</zipcode>
+    <place>Katawa</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzuzu</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-10.9333</latitude>
+    <longitude>34.0167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>105214</zipcode>
+    <place>Kaningína</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzuzu</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.4656</latitude>
+    <longitude>34.0207</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>105215</zipcode>
+    <place>Masasa</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Mzuzu</province>
+    <province_code>15</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.0167</latitude>
+    <longitude>34.6167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106101</zipcode>
+    <place>Mkondowe</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.0417</latitude>
+    <longitude>34.2127</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106102</zipcode>
+    <place>Boghoyo</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.1023</latitude>
+    <longitude>34.2252</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106105</zipcode>
+    <place>Timbiri</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.5428</latitude>
+    <longitude>34.192</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106107</zipcode>
+    <place>Mankhambira</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.7206</latitude>
+    <longitude>34.2958</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106108</zipcode>
+    <place>Fukamalaza</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.75</latitude>
+    <longitude>34.2333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106109</zipcode>
+    <place>Malanda</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.8667</latitude>
+    <longitude>34.1667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106110</zipcode>
+    <place>Kabunduli</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.7333</latitude>
+    <longitude>34.0667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106111</zipcode>
+    <place>Malenga Mzoma</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.9323</latitude>
+    <longitude>34.1334</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106112</zipcode>
+    <place>Fukamapiri</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.952</latitude>
+    <longitude>34.1163</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>106113</zipcode>
+    <place>Zilakoma</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Nkhata Bay</province>
+    <province_code>17</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-12.0905</latitude>
+    <longitude>34.0557</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>103100</zipcode>
+    <place>Rumphi BOMA</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Rumphi</province>
+    <province_code>21</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-11.0186</latitude>
+    <longitude>33.8575</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>103107</zipcode>
+    <place>Mwahenga</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Rumphi</province>
+    <province_code>21</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-10.9167</latitude>
+    <longitude>33.9833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>103110</zipcode>
+    <place>Katumbi</place>
+    <state>Northern Region</state>
+    <state_code>N</state_code>
+    <province>Rumphi</province>
+    <province_code>21</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-10.8125</latitude>
+    <longitude>33.5227</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>315101</zipcode>
+    <place>Chapananga</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chikwawa</province>
+    <province_code>02</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.0528</latitude>
+    <longitude>34.7777</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>315102</zipcode>
+    <place>Kasisi</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chikwawa</province>
+    <province_code>02</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.9577</latitude>
+    <longitude>34.7718</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>315104</zipcode>
+    <place>Katunga</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chikwawa</province>
+    <province_code>02</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.073</latitude>
+    <longitude>34.8196</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>315107</zipcode>
+    <place>Lundu</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chikwawa</province>
+    <province_code>02</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.9841</latitude>
+    <longitude>34.4487</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>315110</zipcode>
+    <place>Ngabu</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chikwawa</province>
+    <province_code>02</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.4943</latitude>
+    <longitude>34.9115</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>315113</zipcode>
+    <place>Masache</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chikwawa</province>
+    <province_code>02</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.5667</latitude>
+    <longitude>34.95</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>306100</zipcode>
+    <place>Chiradzulu BOMA</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chiradzulu</province>
+    <province_code>03</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.6746</latitude>
+    <longitude>35.1407</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>306102</zipcode>
+    <place>Mpama</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chiradzulu</province>
+    <province_code>03</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.6077</latitude>
+    <longitude>35.469</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>306105</zipcode>
+    <place>Kadewere</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chiradzulu</province>
+    <province_code>03</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.5</latitude>
+    <longitude>35.3833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>306106</zipcode>
+    <place>Onga</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chiradzulu</province>
+    <province_code>03</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.35</latitude>
+    <longitude>35.3833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>306108</zipcode>
+    <place>Mpunga</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Chiradzulu</province>
+    <province_code>03</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.8</latitude>
+    <longitude>35.5833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>310101</zipcode>
+    <place>Bvumbwe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Thyolo</province>
+    <province_code>05</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.9167</latitude>
+    <longitude>35.0667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>310102</zipcode>
+    <place>Thomas</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Thyolo</province>
+    <province_code>05</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.0833</latitude>
+    <longitude>34.55</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>310103</zipcode>
+    <place>Mphuka</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Thyolo</province>
+    <province_code>05</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.2333</latitude>
+    <longitude>34.6833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>310110</zipcode>
+    <place>Kapichi</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Thyolo</province>
+    <province_code>05</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.1058</latitude>
+    <longitude>35.1506</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>310114</zipcode>
+    <place>Nsabwe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Thyolo</province>
+    <province_code>05</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.3333</latitude>
+    <longitude>35.2167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301100</zipcode>
+    <place>Lulanga</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.7833</latitude>
+    <longitude>35.6833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301101</zipcode>
+    <place>Makanjila</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-13.7088</latitude>
+    <longitude>35.0448</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301105</zipcode>
+    <place>Jalasi</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.3635</latitude>
+    <longitude>35.4454</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301107</zipcode>
+    <place>Chiunda</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.7595</latitude>
+    <longitude>35.3817</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301108</zipcode>
+    <place>Nankumba</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.3645</latitude>
+    <longitude>34.8227</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301110</zipcode>
+    <place>Mponda</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.4781</latitude>
+    <longitude>35.2645</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301111</zipcode>
+    <place>Ntonda</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.5239</latitude>
+    <longitude>35.3744</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301112</zipcode>
+    <place>Chilipa</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.698</latitude>
+    <longitude>34.9779</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>301113</zipcode>
+    <place>Chimwala</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mangochi Rural</province>
+    <province_code>12</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.6386</latitude>
+    <longitude>35.1833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316101</zipcode>
+    <place>Mlolo</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.75</latitude>
+    <longitude>35.1667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316102</zipcode>
+    <place>Mbenje</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.9804</latitude>
+    <longitude>35.2135</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316104</zipcode>
+    <place>Tengani</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.7333</latitude>
+    <longitude>35.2667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316105</zipcode>
+    <place>Malemia</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.45</latitude>
+    <longitude>34.8833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316106</zipcode>
+    <place>Ngabu</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.9654</latitude>
+    <longitude>35.2166</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316107</zipcode>
+    <place>Makoko</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-17.0022</latitude>
+    <longitude>35.1912</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316108</zipcode>
+    <place>Chimombo</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-17.0167</latitude>
+    <longitude>35.2333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316109</zipcode>
+    <place>Nyachikadza</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-17.1167</latitude>
+    <longitude>35.3</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>316110</zipcode>
+    <place>Ndamera</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Nsanje</province>
+    <province_code>19</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-17.0958</latitude>
+    <longitude>35.219</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>304102</zipcode>
+    <place>Malemia</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Zomba Rural</province>
+    <province_code>23</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.2667</latitude>
+    <longitude>35.3667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>304108</zipcode>
+    <place>Chikowi</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Zomba Rural</province>
+    <province_code>23</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.4167</latitude>
+    <longitude>35.3</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>304109</zipcode>
+    <place>Mwambo</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Zomba Rural</province>
+    <province_code>23</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.4356</latitude>
+    <longitude>35.5144</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>305210</zipcode>
+    <place>Malonje</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Zomba Urban</province>
+    <province_code>23</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.3667</latitude>
+    <longitude>35.35</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>305214</zipcode>
+    <place>Mpunga</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Zomba Urban</province>
+    <province_code>23</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.8</latitude>
+    <longitude>35.5833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311101</zipcode>
+    <place>Chigaru</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.3626</latitude>
+    <longitude>34.9397</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311102</zipcode>
+    <place>Lundu</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.3833</latitude>
+    <longitude>34.9833</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311104</zipcode>
+    <place>Kuntaja</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.513</latitude>
+    <longitude>34.4933</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311105</zipcode>
+    <place>Chileka</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.6679</latitude>
+    <longitude>34.9376</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311106</zipcode>
+    <place>Kapeni</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.785</latitude>
+    <longitude>35.0085</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311108</zipcode>
+    <place>Makata</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.7872</latitude>
+    <longitude>35.0305</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311109</zipcode>
+    <place>Machinjiri</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.2325</latitude>
+    <longitude>35.4146</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311110</zipcode>
+    <place>Somba</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8667</latitude>
+    <longitude>34.9667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>311111</zipcode>
+    <place>Mpemba</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Rural</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8833</latitude>
+    <longitude>34.95</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312202</zipcode>
+    <place>Kachere</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8074</latitude>
+    <longitude>35.0233</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312205</zipcode>
+    <place>Ndirande</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.7697</latitude>
+    <longitude>35.0416</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312210</zipcode>
+    <place>Mbayani</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.7717</latitude>
+    <longitude>35.003</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312211</zipcode>
+    <place>Nyambadwe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.7737</latitude>
+    <longitude>35.022</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312212</zipcode>
+    <place>Chilomoni</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.7793</latitude>
+    <longitude>34.9824</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312214</zipcode>
+    <place>Sunnyside</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.7973</latitude>
+    <longitude>34.9955</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312216</zipcode>
+    <place>Zingwangwa</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8186</latitude>
+    <longitude>35.0154</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312217</zipcode>
+    <place>Chilobwe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8301</latitude>
+    <longitude>35.0069</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312220</zipcode>
+    <place>Nkolokosa</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8143</latitude>
+    <longitude>35.0031</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312222</zipcode>
+    <place>Naperi</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.6473</latitude>
+    <longitude>34.9396</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312223</zipcode>
+    <place>Mount Pleasant</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.7984</latitude>
+    <longitude>35.0149</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312224</zipcode>
+    <place>Mandala</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.7937</latitude>
+    <longitude>35.0059</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312225</zipcode>
+    <place>Chichiri</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8025</latitude>
+    <longitude>35.0475</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312227</zipcode>
+    <place>Kanjedza</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8175</latitude>
+    <longitude>35.0474</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312228</zipcode>
+    <place>Mudi</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8012</latitude>
+    <longitude>35.0727</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312229</zipcode>
+    <place>Limbe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.809</latitude>
+    <longitude>35.0602</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312230</zipcode>
+    <place>Mpingwe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8106</latitude>
+    <longitude>35.0713</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312231</zipcode>
+    <place>Bangwe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8226</latitude>
+    <longitude>35.1006</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312235</zipcode>
+    <place>Chiwembe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.8344</latitude>
+    <longitude>35.0509</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>312238</zipcode>
+    <place>Chigumula</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Blantyre Urban</province>
+    <province_code>24</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.916</latitude>
+    <longitude>35.0554</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>314101</zipcode>
+    <place>Kanduku</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mwanza</province>
+    <province_code>25</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.5617</latitude>
+    <longitude>34.5026</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>302100</zipcode>
+    <place>Balaka</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Balaka</province>
+    <province_code>26</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.9793</latitude>
+    <longitude>34.9557</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>302102</zipcode>
+    <place>Kalembo</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Balaka</province>
+    <province_code>26</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.8446</latitude>
+    <longitude>35.1692</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>302104</zipcode>
+    <place>Toleza</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Balaka</province>
+    <province_code>26</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.9319</latitude>
+    <longitude>35.0084</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>302105</zipcode>
+    <place>Matola</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Balaka</province>
+    <province_code>26</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.9473</latitude>
+    <longitude>34.965</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>302109</zipcode>
+    <place>Phalula</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Balaka</province>
+    <province_code>26</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.2244</latitude>
+    <longitude>34.8903</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>302110</zipcode>
+    <place>Nkaya</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Balaka</province>
+    <province_code>26</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.1282</latitude>
+    <longitude>35.0298</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303102</zipcode>
+    <place>Nyambi</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.6597</latitude>
+    <longitude>35.6276</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303104</zipcode>
+    <place>Ngokwe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.75</latitude>
+    <longitude>35.6167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303105</zipcode>
+    <place>Chikweo</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.7648</latitude>
+    <longitude>35.6691</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303107</zipcode>
+    <place>Kapoloma</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.7333</latitude>
+    <longitude>35.5667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303109</zipcode>
+    <place>Chiwalo</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.7333</latitude>
+    <longitude>35.5333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303110</zipcode>
+    <place>Liwonde</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.0667</latitude>
+    <longitude>35.2254</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303111</zipcode>
+    <place>Kawinga</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.85</latitude>
+    <longitude>35.55</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303112</zipcode>
+    <place>Mlomba</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.0379</latitude>
+    <longitude>35.4639</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303113</zipcode>
+    <place>Nsanama</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.9667</latitude>
+    <longitude>35.5167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303114</zipcode>
+    <place>Mposa</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.1667</latitude>
+    <longitude>35.5167</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303115</zipcode>
+    <place>Chamba</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.7775</latitude>
+    <longitude>35.3963</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>303117</zipcode>
+    <place>Mkula</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Machinga</province>
+    <province_code>28</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.1723</latitude>
+    <longitude>35.3115</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>308100</zipcode>
+    <place>Mulanje BOMA</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mulanje</province>
+    <province_code>29</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-16.0316</latitude>
+    <longitude>35.5</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>308101</zipcode>
+    <place>Juma</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mulanje</province>
+    <province_code>29</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.6167</latitude>
+    <longitude>35.6</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>308104</zipcode>
+    <place>Chikumbu</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Mulanje</province>
+    <province_code>29</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.4667</latitude>
+    <longitude>35.35</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>307102</zipcode>
+    <place>Chiwalo</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Phalombe</province>
+    <province_code>30</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-14.7333</latitude>
+    <longitude>35.5333</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>313101</zipcode>
+    <place>Dambe</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Neno</province>
+    <province_code>31</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.3819</latitude>
+    <longitude>34.5709</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>MW</country_code>
+    <zipcode>313105</zipcode>
+    <place>Mlauli</place>
+    <state>Southern Region</state>
+    <state_code>S</state_code>
+    <province>Neno</province>
+    <province_code>31</province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-15.4761</latitude>
+    <longitude>34.6363</longitude>
+    <accuracy>4</accuracy>
+  </object>
+</zipcodes>

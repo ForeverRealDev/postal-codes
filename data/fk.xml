@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zipcodes>
+  <object>
+    <country_code>FK</country_code>
+    <zipcode>FIQQ 1ZZ</zipcode>
+    <place>Falkland Islands</place>
+    <state></state>
+    <state_code></state_code>
+    <province></province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-51.75</latitude>
+    <longitude>-59.1667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+</zipcodes>

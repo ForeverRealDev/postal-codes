@@ -1,0 +1,44 @@
+[
+    {
+        "country_code": "IM",
+        "zipcode": "IM7",
+        "place": "Churchtown",
+        "state": "",
+        "state_code": "",
+        "province": "Isle of Man",
+        "province_code": "IOM",
+        "community": "",
+        "community_code": "",
+        "latitude": "54.3815",
+        "longitude": "-4.4273",
+        "accuracy": "4"
+    },
+    {
+        "country_code": "IM",
+        "zipcode": "IM9",
+        "place": "Colby",
+        "state": "",
+        "state_code": "",
+        "province": "Isle of Man",
+        "province_code": "IOM",
+        "community": "",
+        "community_code": "",
+        "latitude": "54.0951",
+        "longitude": "-4.6929",
+        "accuracy": "4"
+    },
+    {
+        "country_code": "IM",
+        "zipcode": "IM2",
+        "place": "Douglas",
+        "state": "",
+        "state_code": "",
+        "province": "",
+        "province_code": "",
+        "community": "",
+        "community_code": "",
+        "latitude": "54.15",
+        "longitude": "-4.4833",
+        "accuracy": "4"
+    }
+]

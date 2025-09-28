@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zipcodes>
+  <object>
+    <country_code>GG</country_code>
+    <zipcode>GY6</zipcode>
+    <place>Vale</place>
+    <state></state>
+    <state_code></state_code>
+    <province>Guernsey Channel Islands</province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>49.4858</latitude>
+    <longitude>-2.5196</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>GG</country_code>
+    <zipcode>GY6</zipcode>
+    <place>Saint Andrew</place>
+    <state></state>
+    <state_code></state_code>
+    <province>Guernsey Channel Islands</province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>49.4519</latitude>
+    <longitude>-2.5729</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>GG</country_code>
+    <zipcode>GY7</zipcode>
+    <place>Saint Pierre du Bois</place>
+    <state></state>
+    <state_code></state_code>
+    <province>Guernsey Channel Islands</province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>49.4456</latitude>
+    <longitude>-2.6436</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>GG</country_code>
+    <zipcode>GY7</zipcode>
+    <place>Saint Saviour</place>
+    <state></state>
+    <state_code></state_code>
+    <province>Guernsey Channel Islands</province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>49.4569</latitude>
+    <longitude>-2.6358</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>GG</country_code>
+    <zipcode>GY8</zipcode>
+    <place>Forest</place>
+    <state></state>
+    <state_code></state_code>
+    <province>Guernsey Channel Islands</province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>49.4258</latitude>
+    <longitude>-2.5919</longitude>
+    <accuracy>4</accuracy>
+  </object>
+  <object>
+    <country_code>GG</country_code>
+    <zipcode>GY8</zipcode>
+    <place>Torteval</place>
+    <state></state>
+    <state_code></state_code>
+    <province>Guernsey Channel Islands</province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>49.4333</latitude>
+    <longitude>-2.65</longitude>
+    <accuracy>4</accuracy>
+  </object>
+</zipcodes>

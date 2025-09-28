@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zipcodes>
+  <object>
+    <country_code>CX</country_code>
+    <zipcode>6798</zipcode>
+    <place>Territory of Christmas Island</place>
+    <state></state>
+    <state_code></state_code>
+    <province></province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-10.5</latitude>
+    <longitude>105.6667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+</zipcodes>

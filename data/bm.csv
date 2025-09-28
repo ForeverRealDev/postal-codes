@@ -1,0 +1,54 @@
+country_code,zipcode,place,state,state_code,province,province_code,community,community_code,latitude,longitude,accuracy
+BM,"FL 01",Devonshire,"Devonshire Parish",01,,,,,32.3264,-64.7411,1
+BM,"FL 02",Devonshire,"Devonshire Parish",01,,,,,32.3264,-64.7411,1
+BM,"FL 03",Devonshire,"Devonshire Parish",01,,,,,32.3264,-64.7411,1
+BM,"FL 05",Devonshire,"Devonshire Parish",01,,,,,32.3264,-64.7411,1
+BM,"HM 14",Devonshire,"Devonshire Parish",01,,,,,32.3002,-64.792,3
+BM,"HM 15",Devonshire,"Devonshire Parish",01,,,,,32.3002,-64.792,3
+BM,"HM 16",Devonshire,"Devonshire Parish",01,,,,,32.3002,-64.792,3
+BM,"HM 18",Devonshire,"Devonshire Parish",01,,,,,32.3002,-64.792,3
+BM,"HM 19",Devonshire,"Devonshire Parish",01,,,,,32.2975,-64.7875,3
+BM,"HM 20",Devonshire,"Devonshire Parish",01,,,,,32.3002,-64.792,3
+BM,"CR 01","Hamilton Parish",Hamilton,02,,,,,32.3264,-64.7411,4
+BM,"CR 02","Hamilton Parish",Hamilton,02,,,,,32.3264,-64.7411,4
+BM,"CR 03","Hamilton Parish",Hamilton,02,,,,,32.3264,-64.7411,4
+BM,"CR 04","Hamilton Parish",Hamilton,02,,,,,32.3264,-64.7411,4
+BM,"FL 04","Hamilton Parish",Hamilton,02,,,,,32.3264,-64.7411,4
+BM,"HS 02","Hamilton Parish",Hamilton,02,,,,,32.3264,-64.7411,4
+BM,"HM 08","City of Hamilton",Hamilton,03,,,,,32.2949,-64.783,4
+BM,"HM 09","City of Hamilton",Hamilton,03,,,,,32.2949,-64.783,4
+BM,"HM 10","City of Hamilton",Hamilton,03,,,,,32.2949,-64.783,4
+BM,"HM 11","City of Hamilton",Hamilton,03,,,,,32.2949,-64.783,4
+BM,"HM 12","City of Hamilton",Hamilton,03,,,,,32.2949,-64.783,4
+BM,"HM 17","City of Hamilton",Hamilton,03,,,,,32.2949,-64.783,4
+BM,"HM 19","City of Hamilton",Hamilton,03,,,,,32.2949,-64.783,4
+BM,"HM 01",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 02",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 03",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 04",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 05",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 06",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 07",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 08",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 09",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 13",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 14",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 15",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 16",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 17",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 18",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 19",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HM 20",Pembroke,"Pembroke Parish",05,,,,,32.3002,-64.792,4
+BM,"HS 02","St. George","Saint George",06,,,,,32.3817,-64.6781,4
+BM,"CR 04","St. George's","Saint George’s Parish",07,,,,,32.3264,-64.7411,3
+BM,"HS 02","St. George's","Saint George’s Parish",07,,,,,32.354,-64.7096,3
+BM,"FL 01",Smith’s,"Smith’s Parish",09,,,,,32.3264,-64.7411,1
+BM,"FL 02",Smith’s,"Smith’s Parish",09,,,,,32.3264,-64.7411,1
+BM,"FL 03",Smith’s,"Smith’s Parish",09,,,,,32.3264,-64.7411,1
+BM,"FL 04",Smith’s,"Smith’s Parish",09,,,,,32.3264,-64.7411,3
+BM,"FL 05",Smith’s,"Smith’s Parish",09,,,,,32.3264,-64.7411,1
+BM,"FL 06",Smith’s,"Smith’s Parish",09,,,,,32.3264,-64.7411,1
+BM,"FL 07",Smith’s,"Smith’s Parish",09,,,,,32.3264,-64.7411,1
+BM,"FL 08",Smith’s,"Smith’s Parish",09,,,,,32.3264,-64.7411,1
+BM,"HS 01",Smith’s,"Smith’s Parish",09,,,,,32.354,-64.7096,1
+BM,"HS 02",Smith’s,"Smith’s Parish",09,,,,,32.354,-64.7096,3

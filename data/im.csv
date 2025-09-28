@@ -1,0 +1,4 @@
+country_code,zipcode,place,state,state_code,province,province_code,community,community_code,latitude,longitude,accuracy
+IM,IM7,Churchtown,,,"Isle of Man",IOM,,,54.3815,-4.4273,4
+IM,IM9,Colby,,,"Isle of Man",IOM,,,54.0951,-4.6929,4
+IM,IM2,Douglas,,,,,,,54.15,-4.4833,4

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zipcodes>
+  <object>
+    <country_code>PN</country_code>
+    <zipcode>PCRN 1ZZ</zipcode>
+    <place>Pitcairn, Henderson, Ducie and Oeno Islands</place>
+    <state></state>
+    <state_code></state_code>
+    <province></province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-25.0667</latitude>
+    <longitude>-130.1</longitude>
+    <accuracy>4</accuracy>
+  </object>
+</zipcodes>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zipcodes>
+  <object>
+    <country_code>NU</country_code>
+    <zipcode>9974</zipcode>
+    <place>Niue</place>
+    <state></state>
+    <state_code></state_code>
+    <province></province>
+    <province_code></province_code>
+    <community></community>
+    <community_code></community_code>
+    <latitude>-19.0333</latitude>
+    <longitude>-169.8667</longitude>
+    <accuracy>4</accuracy>
+  </object>
+</zipcodes>
